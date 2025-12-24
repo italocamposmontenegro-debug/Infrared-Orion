@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv
+env/
+venv/
+build/
+dist/
+
+# Data & Models (Large Files)
+data/raw/
+data/processed/
+data/models/
+data/external/
+temp_uploads/
+*.mp4
+*.avi
+*.pkl
+*.pt
+
+# Node / Frontend
+node_modules/
+.next/
+out/
+.DS_Store
+*.local
+
+# IDEs
+.vscode/
+.idea/

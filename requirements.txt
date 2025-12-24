@@ -1,0 +1,8 @@
+opencv-python
+mediapipe
+numpy
+yt-dlp
+ultralytics
+scipy
+pandas
+matplotlib
