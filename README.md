@@ -8,7 +8,7 @@ Este repositorio contiene múltiples herramientas para rehabilitación neurokin�
 Aplicación "Local-First" para gestión clínica domiciliaria y razonamiento clínico basado en CIF.
 - **Ruta:** `./RehAPP`
 - **Tecnologías:** React, TypeScript, Vite, Dexie.js (IndexedDB).
-- **Demo:** [https://italocamposmontenegro-debug.github.io/Infrared-Orion/](https://italocamposmontenegro-debug.github.io/Infrared-Orion/)
+- **Demo:** [https://italocamposmontenegro-debug.github.io/RehAPP-Clinica/](https://italocamposmontenegro-debug.github.io/RehAPP-Clinica/)
 
 ### 2. Infrared Orion - GMA Analysis System
 Advanced computer vision application for early neuromotor assessment (General Movements Assessment - Prechtl).
